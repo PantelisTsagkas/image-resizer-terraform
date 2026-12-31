@@ -16,7 +16,7 @@
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python)
 ![IaC](https://img.shields.io/badge/Infrastructure-as%20Code-00C7B7?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Demo%20%2F%20Learning-yellow?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Done-lightgrey?style=flat-square)
 
 *Drop an image. Watch it flow through a serverless AWS pipeline. Get back three perfectly resized variants.*
 
@@ -31,6 +31,8 @@
 </div>
 
 ---
+
+> **Status: DONE.** The live demo was retired on 31 December 2026: its public API and web page are offline. The code still works, so you can deploy your own copy with `terraform apply` (see the setup steps below).
 
 ## What is this?
 
